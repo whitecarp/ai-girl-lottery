@@ -27,6 +27,7 @@
       "matches": [
         "https://whitecarp.github.io/ai-girl-lottery/*",
         "https://*.workers.dev/*",
+        "https://*.aigoengage.com/*",
         "http://127.0.0.1:*/*",
         "http://localhost:*/*"
       ],

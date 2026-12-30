@@ -12,7 +12,7 @@ GitHub Pages 只有纯静态文件，浏览器出于安全限制无法直接跨�
 > 注意：**Cloudflare Pages** 只是静态页，但 **Cloudflare Workers** 可以把前端网页 + 免 Cookie 的 `/api/comments` 接口一起托管（免费版每天 10 万次请求）。
 
 1. 本仓库已内置 [`worker.js`](./worker.js) 与 [`wrangler.jsonc`](./wrangler.jsonc)。
-2. 部署一次后，直接打开你自己的 `https://ai-girl-lottery.<子域>.workers.dev`，任何人打开就能直接**贴 BV 号/链接一键开抽**；也可通过 `?api=https://...` 或右上角「⚙ 筛选」绑定到 GitHub Pages。
+2. 部署一次后，直接打开官方站点 `https://lottery.aigoengage.com/`（或 `https://ai-girl-lottery.<子域>.workers.dev`），任何人打开就能直接**贴 BV 号/链接一键开抽**；也可通过 `?api=https://...` 或右上角「⚙ 筛选」绑定到 GitHub Pages。
 
 ### 方案 B（本地直接运行零依赖 Node 服务）
 ```bash
